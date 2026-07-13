@@ -17,7 +17,23 @@ This repository documents my learning journey throughout university, internships
 - 💻 Operating Systems
 - 📂 Packet Tracer Labs
 - 📡 Wireshark Practice
-- 📄 GRC Learning Notes
+- 📄 GRC Internship Tasks (THE ARZENS)
+- 🚀 Personal Projects
+
+---
+
+## 📁 Repository Structure
+
+- 📄 GRC Internship Tasks
+- 📖 Cybersecurity Notes
+- 🌐 Networking Concepts
+- 🛡️ Network Security
+- 🔐 Cryptography
+- 💻 Operating Systems
+- 📂 Packet Tracer Labs
+- 📡 Wireshark Practice
+- 🐧 Linux
+- 🐍 Python
 - 🚀 Personal Projects
 
 ---
@@ -33,11 +49,17 @@ This repository documents my learning journey throughout university, internships
 
 ## 📌 Current Status
 
-🎓 BS Cyber Security Student (4th Semester Completed)
+🎓 BS Cyber Security Student – Air University
 
-💼 GRC Intern @ The Arzens
+💼 Governance, Risk & Compliance (GRC) Intern – THE ARZENS
 
-🌱 Currently learning Governance, Risk & Compliance (GRC)
+🌱 Currently Learning
+
+- Governance, Risk & Compliance (GRC)
+- NIST Cybersecurity Framework (CSF) 2.0
+- Risk Assessment
+- Networking
+- Linux
 
 ---
 
